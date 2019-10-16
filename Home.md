@@ -17,4 +17,21 @@
 ### 2019年10月1日版
 
 - 図5.1 で LED 回路が抜けています。図3.2を参考にBCM23に赤色LEDを接続してください。
+- ソースコード4.1およびその他Mockテストコードにおいて，Fail時にGPIOPiInUseエラーが送出される不具合がありました。以下のように修正をしてください。
+
+誤
+
+      # 評価
+      self.assertEqual(actual,expctd)
+      # 破棄
+      xxx.__del__()
+
+正
+
+      # 評価
+      try:
+        self.assertEqual(actual,expctd)
+      finally:
+        xxx.close()
+
 - P.34: 誤「リモートGPIO」→ 正「SPI」
