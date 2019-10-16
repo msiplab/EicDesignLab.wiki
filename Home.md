@@ -1,4 +1,4 @@
-# Welcome to the EicDesignLab wiki!
+# 電子情報通信設計製図wikiへようこそ!
 
 ## よくある質問
 
