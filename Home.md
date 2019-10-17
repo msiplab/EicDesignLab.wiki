@@ -7,10 +7,23 @@
 以下の手順にしたがい、Schematic Frameを回路図に挿入してください。
 1. Fritzing上で回路図表示に切り替え
 1. パーツウィンドウから「Schematic Frame」を検索し、回路図上に配置
+<p align="center">
+<img src="https://github.com/msiplab/EicDesignLab/wiki/materials/fritzingpdf1.png"
+width="360px">
+</p>
 1. インスペクターウィンドウのproject欄に「R1電子情報通信設計製図　第〇班」と記載
 1. descr欄に「センサ・アクチュエータ中間報告デモ回路」と記載
 1. （オプション）rev欄にバージョン番号「1」などを記載
+<p align="center">
+<img src="https://github.com/msiplab/EicDesignLab/wiki/materials/fritzingpdf2.png"
+width="360px">
+</p>
 1. メニューバーから「ファイル」→「エクスポート」→「as Image」→「PDF...」を選択
+<p align="center">
+<img src="https://github.com/msiplab/EicDesignLab/wiki/materials/fritzingpdf3.png"
+width="360px">
+</p>
+
 1. 保存場所とファイル名を指定して「保存」
 1. 保存したPDFファイルを学務情報システムから提出
 
