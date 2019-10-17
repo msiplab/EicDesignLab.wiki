@@ -25,7 +25,7 @@ width="360px"></p>
   * A. ダウンロード方法も含めて https://github.com/msiplab/EicDesignLab/ に情報があります。
 
 * Q. マニュアルと同じRaspberry Pi Zero の Fritzing パーツを選択する方法は？
-  * A. キーワード「Pi Zero」でパーツ検索をしてリスタップされる「Pi Zero」パーツを選択してください。
+  * A. キーワード「Pi Zero」でパーツ検索をしてリストアップされる「Pi Zero」パーツを選択してください。
 
 ## 補足
 
