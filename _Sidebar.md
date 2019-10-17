@@ -1,2 +1,3 @@
 - [EICプログラム](http://eic.eng.niigata-u.ac.jp/)
+- [プログラミングBI/BII](https://github.com/msiplab/EicProgLab)
 - [ソースコード](https://github.com/msiplab/EicDesignLab/)
