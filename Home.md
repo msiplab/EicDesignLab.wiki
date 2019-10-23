@@ -35,6 +35,16 @@ width="360px"></p>
 
 ### 2019年10月1日版
 
+- P.43 のコマンド例に誤りがあります。
+
+誤
+
+      $ sudo cp eiclab_shutdown_button.py /usr/local/sbin/a
+
+正
+
+      $ sudo cp eiclab_shutdown_button.py /usr/local/sbin/
+
 - 図5.1 で LED 回路が抜けています。図3.2を参考にBCM23に赤色LEDを接続してください。
 - ソースコード4.1およびその他Mockテストコードにおいて，Fail時にGPIOPinInUseエラーが送出される不具合がありました。以下のように修正をしてください。
 
