@@ -30,6 +30,32 @@ width="360px"></p>
 ## 補足
 
 - マニュアル図3.2, 図5.1の回路において、フォトリフレクタのエミッタ端子に接続されている抵抗100kΩは，適宜変更してください。10kΩに変えることを推奨します。
+- スレッド版ライントレーサー用クラス定義の例です。メソッド line_follow()の出力を　Robotオブジェクトの source に繋ぐことができます。
+
+      import numpy as np
+      
+      class LineFollower:
+          def __init__(self,photorefs):
+              self.prs = photorefs                
+          
+          def prs2mtrs(self):
+              """ フォトリフレクタの値をモーター制御の強度値に変換 """
+              # フォトリフレクタの値を読み出し
+              vec_x = np.array([ self.prs[idx].value for idx in range(len(self.prs)) ])
+              
+              # モーター制御の強度値を計算（ここを工夫）
+              vec_y = ... 
+ 
+              # 出力範囲を[-1,1]に直して出力
+              left, right = vec_y[0], vec_y[1]
+              return (clamped(left),clamped(right))
+
+          def line_follow(self):
+              while True:
+                  yield self.prs2mtrs()
+
+      def clamped(v):
+          return max(-1,min(1,v))
 
 ## マニュアル訂正
 
