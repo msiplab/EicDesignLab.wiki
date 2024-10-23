@@ -8,7 +8,7 @@
 1. Fritzing上で回路図表示に切り替え
 1. パーツウィンドウから「Schematic Frame」を検索し、回路図上に配置<p align="center"><img src="https://github.com/msiplab/EicDesignLab/wiki/materials/fritzingpdf1.png"
 width="360px"></p>
-1. インスペクターウィンドウのproject欄に「R4電子情報通信設計製図　第〇班」と記載
+1. インスペクターウィンドウのproject欄に「R6電子情報通信設計製図　第〇班」と記載
 1. descr欄に「センサ・アクチュエータ中間報告デモ回路」と記載
 1. （オプション）rev欄にバージョン番号「1」などを記載<p align="center"><img src="https://github.com/msiplab/EicDesignLab/wiki/materials/fritzingpdf2.png"
 width="360px"></p>
